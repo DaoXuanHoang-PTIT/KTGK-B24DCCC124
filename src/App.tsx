@@ -6,7 +6,7 @@ import PostDetail from "./ktgk_b24dccc124/postdetail/Postdetail";
 import PostForm from "./ktgk_b24dccc124/postform/Postform";
 import {Post} from "./types"
 import Minhchim from "./img/Minhchim.jpg";
-import barca from "./img/Screenshot 2025-10-30 142628.png";
+import barca from "./img/pedri-meme.png";
 
 
 export default function App() {
